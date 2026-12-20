@@ -51,4 +51,4 @@ To transform raw retail data into meaningful business insights and support data-
 # Dashboard Preview
 ![Retail Sales Dashboard](Retail_Dashboard.png)
 
-![Retail Sales Dashboard](Retail_Dashboard.png)
+
