@@ -49,5 +49,6 @@ This project focuses on analyzing retail sales data to identify business trends,
 To transform raw retail data into meaningful business insights and support data-driven decision-making.
 # Dashboard Preview
 ![Retail Sales Dashboard](Retail_Dashboard.png)
-
 ![Retail Sales Analytics Dashboard](Retail_Dashboard.png)
+
+![Retail Sales Dashboard](Retail_Dashboard.png)
